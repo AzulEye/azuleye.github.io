@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aharon Azulay | AI Safety Researcher</title>
+  <title>Aharon Azulay | AI Researcher</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -439,7 +439,10 @@
   <!-- ===== HERO ===== -->
   <header class="site-header" id="home">
     <h1>Aharon Azulay</h1>
-    <p class="subtitle">AI Safety Researcher | Applied Epistemologist</p>
+    <p class="contact-info-header">
+      <a href="mailto:aazuleye@gmail.com">aazuleye@gmail.com</a>
+    </p>
+    <p class="subtitle">AI Researcher · Interpretability, Safety & Generative Systems</p>
     <div class="main-nav">
       <nav>
         <a href="#about">About</a>
@@ -459,11 +462,7 @@
     <div class="about-content">
         <img src="fos.jpeg" alt="Aharon Azulay" class="profile-photo">
         <p>
-            AI researcher with an MSc in computational neuroscience and a PhD in artificial neural networks interpretability and robustness.
-            Developed multiple generative models used millions of times across different products (Lightricks).
-            Since October 2024, I have dedicated myself to technical AI safety, aiming to apply my expertise
-            in mechanistic interpretability, training, and evaluation of transformer-based systems to mitigate
-            catastrophic risks and ensure beneficial AI development.
+            AI researcher with 12 years in neural networks, from computational neuroscience through a PhD in machine learning to industry research. My work combines published research on the interpretability, safety, and applications of neural networks with experience developing and shipping generative AI systems. More fox than hedgehog, I look for connections between ideas, disciplines, and frameworks. I am committed to helping shape a beneficial AI future by making AI systems more controllable, aligned, and interpretable.
         </p>
     </div>
   </section>
@@ -472,11 +471,19 @@
   <section id="experience">
     <h2>Research & Work Experience</h2>
     <div class="card">
-      <h3 class="job-title">Research Fellowship | Cambridge AI Safety Hub</h3>
-      <span class="date-range">Dec 2025 - Present · 1 mo</span>
-      <p style="margin-bottom: 0.85rem; color: #777; font-size: 0.95em;">Cambridge, England, United Kingdom · Hybrid</p>
+      <h3 class="job-title">Senior AI Researcher | Photoroom</h3>
+      <span class="date-range">2026 – Present</span>
       <ul>
-        <li>MARS fellow, working on VLM interpretability in collaboration with Yossi Gandelsman</li>
+        <li>Developed Photoroom’s Fidelity Layer, an agentic framework for improving frontier image and video models, powered by a state-of-the-art fidelity-tuned VLM I trained.</li>
+        <li>Shipped a real-time diffusion video editing model.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 class="job-title">MARS Fellow | Cambridge AI Safety Hub</h3>
+      <span class="date-range">2025 – 2026</span>
+      <ul>
+        <li>Worked on vision-language model interpretability and safety, in collaboration with Yossi Gandelsman.</li>
+        <li>Published <a href="https://arxiv.org/abs/2605.00583" target="_blank" rel="noopener noreferrer">Jailbreaking Vision-Language Models Through the Visual Modality</a> (ICML 2026), showing that frontier VLMs are vulnerable to jailbreaks through the visual modality. <a href="https://github.com/AzulEye/vlm-jailbreaks" target="_blank" rel="noopener noreferrer">Code</a>.</li>
       </ul>
     </div>
     <div class="card">
@@ -492,20 +499,23 @@
             <li><a href="https://github.com/AzulEye/triviality_detector" target="_blank" rel="noopener noreferrer">Triviality Detector with LLMs:</a> Introduced a metric for evaluating model outputs' triviality, demonstrating a novel approach to scalable oversight for frontier model alignment. (<a href="https://open.substack.com/pub/aharonazulay/p/measuring-triviality-with-llms?r=4kzqkz&utm_campaign=post&utm_medium=web&showWelcomeOnShare=false" target="_blank" rel="noopener noreferrer">Substack article</a>)</li>
             <li><a href="https://github.com/AzulEye/obscure-scientific-facts-benchmark" target="_blank" rel="noopener noreferrer">Obscure Scientific Facts Benchmark for LLMs:</a> Designed to evaluate the factuality of frontier LLMs.</li>
             <li><a href="https://docs.google.com/document/d/1wzfVOnFlVzessLYCX66zkHoMPc-5nPRbL7dIoyi7eOs/edit" target="_blank" rel="noopener noreferrer">Analysis of Chess Grandmaster-level Transformer:</a> Conducted a detailed mechanistic interpretability study of Grandmaster-level chess-playing transformers. Explored fingerprints for generalization vs memorization and implicit planning.</li>
-            <li><a href="https://open.substack.com/pub/aharonazulay/p/does-competence-increase-stability" target="_blank" rel="noopener noreferrer">Does Competence Increase Stability? A Chess Analogy</a> - Discussed the risks and benefits of open-sourcing AI.</li>
+            <li><a href="https://open.substack.com/pub/aharonazulay/p/does-competence-increase-stability" target="_blank" rel="noopener noreferrer">Does Competence Increase Stability? A Chess Analogy</a> — discussed the risks and benefits of open-sourcing AI.</li>
+            <li>Self-Doubt Tokens Are Error Detectors.</li>
           </ul>
         </li>
       </ul>
     </div>
     <div class="card">
       <h3 class="job-title">AI Researcher | Lightricks</h3>
-      <span class="date-range">2020 – 2024</span>
+      <span class="date-range">2020 – 2025</span>
       <ul>
-        <li><strong>Transformer-based Video Editing:</strong> Led development of a novel transformer architecture enabling temporally consistent real-time editing on a single V100 GPU <a href="https://www.youtube.com/shorts/loRIaQCwbYA" target="_blank" rel="noopener noreferrer">[Example output].</a></li>
-        <li><strong>Automatic Color Correction:</strong> Deployed RLHF-inspired pipeline enhancing color accuracy in images, validated with user metrics across millions of users.</li>
-        <li><strong>Video Temporal Consistency</strong> (<a href="https://openaccess.thecvf.com/content/WACV2022/papers/Azulay_Temporally_Stable_Video_Segmentation_Without_Video_Annotations_WACV_2022_paper.pdf" target="_blank" rel="noopener noreferrer">WACV, 2022</a>): Published a method for improving temporal stability of generative video editing.</li>
-        <li><strong>Bokeh Simulation System:</strong> Engineered a depth-aware rendering system for realistic blur effects, integrated in flagship apps and used millions of times.</li>
-        <li><strong>AI Curriculum Development:</strong> Initiated and delivered an internal AI training curriculum covering alignment, interpretability, fine-tuning, reinforcement learning, and agentic systems, enhancing the tech department's (100+ people) alignment with frontier AI developments. <a href="https://youtu.be/X2HHUjgDYXs" target="_blank" rel="noopener noreferrer">[Recording of one lecture about ways to invest test-time compute, predicting the latest trend 5 months before o1 release]</a></li>
+        <li><strong>Transformer-based Video Editing:</strong> Shipped a novel transformer architecture (before the release of Sora) enabling temporally consistent real-time video editing on a single V100 GPU, which helped motivate the shift to video-first products such as the LTX model. <a href="https://www.youtube.com/shorts/loRIaQCwbYA" target="_blank" rel="noopener noreferrer">Example output</a>.</li>
+        <li><strong>Automatic Color Correction:</strong> Developed an RLHF-based method for color accuracy in images without a ColorChecker, validated with user metrics across millions of users.</li>
+        <li><strong>Bokeh Simulation System:</strong> Built a depth-aware system for realistic bokeh effects, integrated into flagship apps and used millions of times.</li>
+        <li><strong>Glasses removal:</strong> Published a method for consistent glasses removal from videos using synthetic data (<a href="https://arxiv.org/abs/2406.14510" target="_blank" rel="noopener noreferrer">ICLR 2025 Workshop</a>).</li>
+        <li><strong>Text-guided colorization:</strong> Published a text-guided diffusion method for image colorization (<a href="https://arxiv.org/abs/2312.04145" target="_blank" rel="noopener noreferrer">SIGGRAPH Asia 2023</a>).</li>
+        <li><strong>Video Temporal Consistency</strong> (<a href="https://openaccess.thecvf.com/content/WACV2022/papers/Azulay_Temporally_Stable_Video_Segmentation_Without_Video_Annotations_WACV_2022_paper.pdf" target="_blank" rel="noopener noreferrer">WACV 2022</a>): Published a method for improving temporal stability of generative video editing. Began as a research intern in 2020.</li>
+        <li><strong>Teaching:</strong> Taught advanced generative AI (2024–2025), including an internal curriculum on alignment, interpretability, fine-tuning, reinforcement learning, and agentic systems. <a href="https://youtu.be/X2HHUjgDYXs" target="_blank" rel="noopener noreferrer">Recorded lecture on investing test-time compute</a>, five months before the OpenAI o1 release.</li>
       </ul>
     </div>
   </section>
@@ -517,7 +527,8 @@
         <h3>PhD, Machine Learning</h3>
         <p> Hebrew University (Edmond & Lily Safra Center) <span class="date-range" style="display:inline; font-style:normal;">| 2016 – 2021</span></p>
         <p><strong>Advisor:</strong> Prof. Yair Weiss</p>
-        <p><strong>Thesis:</strong> <em>Why do deep convolutional networks generalize poorly to small image transformations?</em> (<a href="https://www.jmlr.org/papers/v20/19-519.html" target="_blank" rel="noopener noreferrer">JMLR, 2019</a>, 700+ citations). My research focused on neural network robustness, generalization failures, and the connection to adversarial examples.</p>
+        <p><strong>Thesis:</strong> <em>Why do deep convolutional networks generalize poorly to small image transformations?</em> (<a href="https://www.jmlr.org/papers/v20/19-519.html" target="_blank" rel="noopener noreferrer">JMLR, 2019</a>, 800+ citations). Research on neural network robustness, generalization failures, and mechanistic interpretability, supervised by Prof. Yair Weiss.</p>
+        <p><strong>Also:</strong> Brains, Minds, and Machines course, MIT (2018).</p>
         <p><strong>Relevant Coursework:</strong> Advanced theoretical and practical ML, Computational neuroscience, Reinforcement learning, Bayesian inference, Graph theory, and Philosophy of mind.</p>
     </div>
     <div class="card">
@@ -553,6 +564,11 @@
   <section id="publications">
     <h2>Publications (Peer-Reviewed)</h2>
     <ul>
+      <li>
+        <span class="publication-authors">Aharon Azulay, Jan Dubiński, Zhuoyun Li, Atharv Mittal, Yossi Gandelsman (2026).</span>
+        <span class="publication-title"><a href="https://arxiv.org/abs/2605.00583" target="_blank" rel="noopener noreferrer">Jailbreaking Vision-Language Models Through the Visual Modality.</a></span>
+        <span class="publication-venue">ICML.</span>
+      </li>
       <li>
         <span class="publication-authors">Aharon Azulay, Yair Weiss (2019).</span>
         <span class="publication-title"><a href="https://www.jmlr.org/papers/v20/19-519.html" target="_blank" rel="noopener noreferrer">Why do deep convolutional networks generalize so poorly to small image transformations?</a></span>
@@ -604,7 +620,7 @@
         Email: <a href="mailto:aazuleye@gmail.com">aazuleye@gmail.com</a>
       </p>
       <p>
-        Seeking full-time research roles in technical AI safety (interpretability, alignment, evaluations) in Paris, UK, US, or remote.
+        Senior AI Researcher at Photoroom. Previously a MARS fellow at the Cambridge AI Safety Hub and an AI researcher at Lightricks.
       </p>
       <div class="social-icons">
         <a href="https://www.linkedin.com/in/aharonazulay" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
@@ -631,8 +647,5 @@
     </div>
   </section>
 
-  <script>
-    document.getElementById('currentYear').textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
